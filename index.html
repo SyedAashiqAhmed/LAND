@@ -347,15 +347,20 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <header class="sticky top-0 z-50 w-full backdrop-blur-xl bg-dark-surface-container-lowest/85 border-b border-dark-outline-variant/30">
       <div class="max-w-7xl mx-auto px-page-margin py-3 flex items-center justify-between gap-gutter-md">
         <!-- Brand Logo -->
-        <a href="#home" class="flex items-center gap-gutter-sm shrink-0">
-          <span class="w-9 h-9 rounded-md bg-gradient-to-br from-light-primary to-prism-deep border border-prism-glow/40 flex items-center justify-center shadow-md shadow-prism-violet/30">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M12 3L21 19H3L12 3Z" stroke="#E7E0ED" stroke-width="2" stroke-linejoin="round"></path>
-              <path d="M12 3L16.5 19H7.5L12 3Z" fill="#A078FF" fill-opacity="0.5"></path>
-            </svg>
-          </span>
-          <span class="font-display text-title-lg tracking-tight text-dark-on-surface" data-design-text-token="title-lg">PRISM</span>
-        </a>
+        
+<a href="#home" class="flex items-center gap-3 shrink-0">
+  <span class="relative block w-14 h-14 rounded-[22%] overflow-hidden shrink-0 shadow-lg shadow-purple-500/25">
+    <img
+      src="/img.png"
+      alt="PRISM"
+      class="absolute inset-0 w-full h-full object-cover scale-[1.22]"
+    />
+  </span>
+  <span class="font-display text-2xl font-bold tracking-tight text-dark-on-surface">
+    PRISM
+  </span>
+</a>
+
 
         <!-- Desktop Pill Nav -->
         <nav aria-label="Primary" class="hidden lg:flex items-center gap-1 p-1 rounded-full bg-dark-surface-container-low/90 border border-dark-outline-variant/40">
@@ -446,7 +451,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 <span class="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true">explore</span>
                 <span class="font-label text-label-lg" data-design-text-token="label-lg">Explore Features</span>
               </a>
-            </div>
+            </div>  
           </div>
 
           <!-- Right Column: Realistic Angled Smartphone Mockup + Floating Notification Cards -->
@@ -1336,7 +1341,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <div class="max-w-7xl mx-auto px-page-margin py-gutter-xl flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
         <div class="flex items-center gap-gutter-sm">
           <span class="font-display text-title-md text-dark-on-surface">PRISM</span>
-          <span class="font-body text-body-sm text-dark-on-surface-variant">— Private notification and finance tracking</span>
+          <span class="font-body text-body-sm text-dark-on-surface-variant">— Personal Intelligence System Management</span>
         </div>
 
         <nav aria-label="Footer Links" class="flex flex-wrap items-center gap-gutter-lg">
